@@ -1,0 +1,13 @@
+:root{color-scheme:light dark;--bg:#fbfcfe;--ink:#182033;--soft:#e8ecf5;--accent:#3b4fd8}
+@media(prefers-color-scheme:dark){:root{--bg:#141927;--ink:#e8ecf7;--soft:#252d42;--accent:#8f9dff}}
+body{width:300px;margin:0;background:var(--bg);color:var(--ink);font:13px/1.4 system-ui,sans-serif}
+main{display:grid;gap:12px;padding:16px}
+#now{margin:0;min-height:4.2em;max-height:7em;overflow:auto;font:16px/1.45 "New York",Georgia,serif;border-left:3px solid var(--accent);padding-left:10px}
+small{opacity:.7}
+.row{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+button,select{font:inherit;color:inherit;background:var(--soft);border:0;border-radius:6px;padding:7px}
+button{cursor:pointer}
+#page{background:var(--accent);color:var(--bg);font-weight:600}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+label{display:grid;grid-template-columns:1fr auto;gap:4px}
+select,input{grid-column:1/-1;width:100%;accent-color:var(--accent)}

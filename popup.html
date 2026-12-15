@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="popup.css">
+<main>
+  <p id="now" aria-live="polite"></p>
+  <small id="pos"></small>
+  <div class="row">
+    <button id="back">Back</button><button id="toggle">Pause</button><button id="next">Skip</button><button id="stop">Stop</button>
+  </div>
+  <button id="page">Read this page</button>
+  <label>Voice <select id="voice"></select></label>
+  <label>Speed <output id="speedOut"></output><input id="speed" type="range" min="0.5" max="2.5" step="0.1"></label>
+  <label>Volume <input id="volume" type="range" min="0" max="1" step="0.05"></label>
+  <button id="preview">Preview voice</button>
+</main>
+<script src="popup.js"></script>
